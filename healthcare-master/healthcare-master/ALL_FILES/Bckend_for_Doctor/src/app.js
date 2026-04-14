@@ -42,14 +42,12 @@ app.use(cookieParser());
 
 // --- Route Imports ---
 import doctorRouter from "./routes/Doctor.routes.js";
-import aiRouter from "./routes/Ai.routes.js";
 import appointmentRouter from "./routes/Appointment.routes.js";
 import liveFeaturesRouter from "./routes/LiveFeatures.routes.js";
 import adminRouter from "./routes/Admin.routes.js";
 
 // --- Route Declarations ---
 app.use("/api/v1/doctors", doctorRouter);
-app.use("/api/v1/doctor-ai", aiRouter);
 app.use("/api/v1/appointments", appointmentRouter);
 app.use("/api/v1/live", liveFeaturesRouter);
 app.use("/api/v1/admin", adminRouter);

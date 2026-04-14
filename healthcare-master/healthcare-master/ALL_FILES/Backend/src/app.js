@@ -37,11 +37,14 @@ app.use(express.static("public"));
 app.use(cookieParser());
 
 import userRouter from "./routes/user.routes.js";
-import aiRouter from "./routes/Ai.routes.js";
 import adminRouter from "./routes/admin.routes.js";
 
 app.use("/api/v1/users", userRouter);
-app.use("/api/v1/ai", aiRouter);
+app.use("/api/v1/admin", adminRouter);
+import userRouter from "./routes/user.routes.js";
+import adminRouter from "./routes/admin.routes.js";
+
+app.use("/api/v1/users", userRouter);
 app.use("/api/v1/admin", adminRouter);
 
 app.get("/", (req, res) => {
